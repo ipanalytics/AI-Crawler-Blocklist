@@ -1,5 +1,5 @@
 # AI-Crawler-Blocklist
-# Generated: 2026-12-01T02:02:15Z
+# Generated: 2026-12-02T02:28:03Z
 # Source: https://github.com/ipanalytics/AI-Crawler-Blocklist
 # Policy: official/operator-published sources only
 # WARNING: Review before hard drop. Search crawlers may affect visibility.
