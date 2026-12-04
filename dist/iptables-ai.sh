@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # AI-Crawler-Blocklist
-# Generated: 2026-12-03T07:19:24Z
+# Generated: 2026-12-04T07:55:34Z
 # Source: https://github.com/ipanalytics/AI-Crawler-Blocklist
 # Policy: official/operator-published sources only
 # WARNING: Review before hard drop. Search crawlers may affect visibility.
@@ -279,7 +279,6 @@ ipset add "$IPSET_V4" "135.13.64.240/28" -exist
 ipset add "$IPSET_V4" "135.171.251.169/32" -exist
 ipset add "$IPSET_V4" "135.220.73.208/28" -exist
 ipset add "$IPSET_V4" "135.220.73.240/28" -exist
-ipset add "$IPSET_V4" "135.222.99.32/28" -exist
 ipset add "$IPSET_V4" "135.233.181.16/28" -exist
 ipset add "$IPSET_V4" "135.233.63.237/32" -exist
 ipset add "$IPSET_V4" "135.234.221.112/32" -exist
