@@ -12,7 +12,7 @@ AI-Crawler-Blocklist publishes AI crawler blocklists and deployment-ready firewa
   <a href="https://github.com/ipanalytics/AI-Crawler-Blocklist/releases"><img alt="Release" src="https://img.shields.io/github/v/release/ipanalytics/AI-Crawler-Blocklist?display_name=tag&sort=date"></a>
   <img alt="Dataset" src="https://img.shields.io/badge/dataset-generated%20dist-2f6fed">
   <img alt="Python" src="https://img.shields.io/badge/python-3.12-3776ab">
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
+  <a href="https://github.com/the-shop/mitnc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MITNC--1.0-red.svg" alt="License: MITNC-1.0"></a>
 </p>
 
 ---
@@ -297,7 +297,8 @@ Production deployments should pin to a release tag or mirror `dist/` through int
 
 ## License
 
-MIT. See [`LICENSE`](./LICENSE).
+MITNC-1.0 (MIT + No Claude) — see [`LICENSE`](./LICENSE) for the full text. Third-party data and upstream sources keep their own terms.
+
 
 ## Disclaimer
 
