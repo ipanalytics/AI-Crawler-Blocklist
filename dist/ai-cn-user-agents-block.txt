@@ -1,9 +1,9 @@
 # AI-Crawler-Blocklist
-# Generated: 2027-01-01T06:54:10Z
+# Generated: 2027-01-01T19:51:52Z
 # Source: https://github.com/ipanalytics/AI-Crawler-Blocklist
 # Policy: official/operator-published sources only
 # WARNING: Review before hard drop. Search crawlers may affect visibility.
 Baiduspider
-ByteSpider
 Bytespider
+ByteSpider
 PetalBot
